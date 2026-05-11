@@ -1,4 +1,3 @@
-
 # MARS: LLM-Guided Retrieval and Search for Molecular Structure Elucidation from Mass Spectra
 ## Environment Setup
 
