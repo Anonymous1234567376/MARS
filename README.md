@@ -38,5 +38,8 @@ docker pull wishartlab/cfmid:latest
 Run the evaluation on the test set:
 
 ```
-python src/main.py
+# MolPuzzle
+python src/main.py --config molpuzzle.yaml
+# NPLIB1
+python src/main.py --config nplib1.yaml
 ```
